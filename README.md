@@ -50,7 +50,6 @@ The application follows a RAG pipeline:
 ChatWithPDF/
 │
 ├── app.py
-├── main.py
 ├── requirements.txt
 ├── .gitignore
 ├── README.md
