@@ -1,3 +1,7 @@
+## Application Preview
+
+![Chat with PDF Application](assets/chatwithpdf.png)
+
 # Chat with PDF — AI-Powered RAG Chatbot
 
 An AI-powered PDF chatbot that allows users to upload PDF documents and ask questions about their content using natural language.
